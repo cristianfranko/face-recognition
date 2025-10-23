@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+face-recognition
+opencv-python
+numpy
+sqlalchemy
+pydantic
+python-multipart
+psycopg2-binary
